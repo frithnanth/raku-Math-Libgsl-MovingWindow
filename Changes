@@ -1,6 +1,7 @@
 Revision history for Math-Libgsl-MovingWindow
 
 {{$NEXT}}
+    - Add support for MacOS
 
 0.0.4  2022-12-07T10:57:17+01:00
     - Use zef ecosystem
