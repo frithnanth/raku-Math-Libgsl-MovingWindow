@@ -19,7 +19,7 @@
   },
   "resources": [
   ],
-  "source-url": "git://github.com/frithnanth/raku-Math-Libgsl-MovingWindow.git",
+  "source-url": "https://github.com/frithnanth/raku-Math-Libgsl-MovingWindow.git",
   "tags": [
     "math",
     "nativecall"
